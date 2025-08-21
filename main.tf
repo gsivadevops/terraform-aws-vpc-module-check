@@ -1,5 +1,6 @@
 module "vpc" {
-  source = "../terraform-aws-vpc-module"
+  # source = "../terraform-aws-vpc-module"
+  source = "git::https://github.com/gsivadevops/terraform-aws-vpc-module.git?ref=main"  
   project = var.project
   environment = var.environment
   public_subnet_cidrs = var.public_subnet_cidrs
